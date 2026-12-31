@@ -26,6 +26,7 @@ jobs:
       - name: Sav app artifacts
         uses: actions/upload-artifact@v3
         with:
+          retention-days: 1
           name: app
           path: dist/app
 
